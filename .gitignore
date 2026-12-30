@@ -1,0 +1,42 @@
+# Senhas e chaves: nunca vão para o GitHub
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+credentials*.json
+service-account*.json
+secrets.*
+
+# Documentos e dados de clientes
+/privado/
+*.db
+*.sqlite
+*.csv
+*.xlsx
+
+# Node (Vite, Next, Astro e outros)
+node_modules/
+dist/
+build/
+.next/
+.astro/
+.vercel/
+.netlify/
+*.log
+
+# Python (automações)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+
+# Prévias geradas
+/previas/
