@@ -1,5 +1,5 @@
 /* Troque as cores e as fontes aqui para dar a cara do cliente */
-:root{--fundo:#fbfaf7;--texto:#1d1c1a;--suave:#5f5b54;--cor:#17594a;--sobre-cor:#fff;--linha:#dedad2;--fonte:system-ui,sans-serif}
+:root{--fundo:#fbfaf7;--texto:#1d1c1a;--suave:#5f5b54;--cor:#0b0b0c;--sobre-cor:#fff;--linha:#dedad2;--fonte:system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{background:var(--fundo);color:var(--texto);font:17px/1.6 var(--fonte)}
@@ -19,3 +19,4 @@ footer{border-top:1px solid var(--linha);padding-block:32px;color:var(--suave)}
 :focus-visible{outline:3px solid var(--cor);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 figure{margin:0 0 64px}figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--linha)}figcaption{margin-top:16px}figcaption p{color:var(--suave)}
+.marca{display:flex;align-items:center;gap:12px}

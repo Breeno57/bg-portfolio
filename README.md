@@ -1,6 +1,8 @@
-# BG: sites e landing pages
+<img src="img/logo-bg.svg" width="72" height="72" alt="Logo bg">
 
-Projetos de demonstração feitos pela BG, no Rio de Janeiro. As empresas mostradas aqui são fictícias.
+# Brenno Gabriel: criação de sites
+
+Projetos de demonstração feitos por Brenno Gabriel, no Rio de Janeiro. As empresas mostradas aqui são fictícias.
 
 ## Nuvem Cel
 Loja de celulares, com vitrine, ofertas e carrinho.
@@ -13,6 +15,6 @@ Estúdio de unhas, com serviços, modelos e pedido de horário.
 ![Página inicial do Estúdio Dália](img/estudio-dalia.png)
 
 ## Contato
-Instagram: [@bg.webcreate](https://www.instagram.com/bg.webcreate/)
+Instagram: [@brennogabriel.sites](https://www.instagram.com/brennogabriel.sites/)
 
 Este repositório mostra só imagens. O código dos sites não é público. Todos os direitos reservados.
